@@ -1,0 +1,12 @@
+# Chave e mensagem geradas localmente
+/chave.key
+/LEIA ISSO.txt
+
+# Arquivos locais de laboratório
+/test_files/*
+!/test_files/.gitkeep
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.py[cod]
